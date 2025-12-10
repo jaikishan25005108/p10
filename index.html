@@ -1,0 +1,281 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlexFit Fitness Club</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f3f3f3;
+            color: #222;
+        }
+
+        /* HEADER */
+        header {
+            background: url('https://images.unsplash.com/photo-1554284126-aa88f22d8b74') center/cover no-repeat;
+            height: 360px;
+            text-align: center;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            box-shadow: inset 0 0 0 2000px rgba(0,0,0,0.4);
+        }
+        header h1 {
+            font-size: 50px;
+            margin: 0;
+            text-shadow: 3px 3px 8px black;
+        }
+        header p {
+            font-size: 20px;
+            text-shadow: 2px 2px 8px black;
+        }
+
+        /* NAVIGATION */
+        nav {
+            background: #111;
+            padding: 12px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 20px;
+            font-size: 18px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #fbbf24;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        h2 {
+            margin-top: 40px;
+            color: #111;
+        }
+
+        /* CLASS SCHEDULE */
+        .schedule-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        .schedule-table th, .schedule-table td {
+            padding: 14px;
+            border: 1px solid #ccc;
+            text-align: center;
+        }
+        .schedule-table th {
+            background: #111;
+            color: white;
+        }
+
+        /* TRAINER PROFILES */
+        .trainers {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .trainer-card {
+            background: white;
+            flex: 1;
+            min-width: 280px;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+        .trainer-card img {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        /* MEMBERSHIP PLANS */
+        .plans {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .plan {
+            flex: 1;
+            min-width: 280px;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+        .plan h3 {
+            margin-top: 0;
+        }
+        .plan button {
+            margin-top: 15px;
+            padding: 12px 20px;
+            background: #111;
+            color: white;
+            border-radius: 6px;
+            border: none;
+            cursor: pointer;
+        }
+        .plan button:hover {
+            background: #333;
+        }
+
+        /* BLOG POSTS */
+        .blog {
+            display: grid;
+            gap: 20px;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        }
+        .blog-post {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+        .blog-post img {
+            width: 100%;
+            height: 180px;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+
+        /* FOOTER */
+        footer {
+            margin-top: 40px;
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>FlexFit Fitness Club</h1>
+        <p>Train Hard. Stay Healthy. Feel Amazing.</p>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="#schedule">Class Schedule</a>
+        <a href="#trainers">Trainers</a>
+        <a href="#plans">Membership</a>
+        <a href="#blog">Fitness Blog</a>
+    </nav>
+
+    <div class="container">
+
+        <!-- CLASS SCHEDULE -->
+        <h2 id="schedule">Weekly Class Schedule</h2>
+        <table class="schedule-table">
+            <tr>
+                <th>Day</th>
+                <th>Class</th>
+                <th>Time</th>
+            </tr>
+            <tr><td>Monday</td><td>Yoga</td><td>7:00 AM</td></tr>
+            <tr><td>Tuesday</td><td>HIIT</td><td>6:00 PM</td></tr>
+            <tr><td>Wednesday</td><td>Pilates</td><td>8:00 AM</td></tr>
+            <tr><td>Thursday</td><td>Strength Training</td><td>6:30 PM</td></tr>
+            <tr><td>Friday</td><td>Cardio Blast</td><td>7:00 AM</td></tr>
+        </table>
+
+        <!-- TRAINER PROFILES -->
+        <h2 id="trainers">Meet Our Trainers</h2>
+        <div class="trainers">
+
+            <div class="trainer-card">
+                <img src="https://images.unsplash.com/photo-1594737625785-c4b83bb296a1" alt="">
+                <h3>Alex Johnson</h3>
+                <p>Certified Strength & Conditioning Specialist</p>
+            </div>
+
+            <div class="trainer-card">
+                <img src="https://images.unsplash.com/photo-1597347316963-8ec39c2a4f85" alt="">
+                <h3>Maria Lopez</h3>
+                <p>Yoga & Pilates Instructor</p>
+            </div>
+
+            <div class="trainer-card">
+                <img src="https://images.unsplash.com/photo-1594737625726-184c51d9a533" alt="">
+                <h3>Daniel Smith</h3>
+                <p>Cardio & HIIT Coach</p>
+            </div>
+
+        </div>
+
+        <!-- MEMBERSHIP PLANS -->
+        <h2 id="plans">Membership Plans</h2>
+        <div class="plans">
+
+            <div class="plan">
+                <h3>Basic Plan</h3>
+                <p>$25 / month</p>
+                <p>Access to gym equipment<br>1 group class per week</p>
+                <button>Join Now</button>
+            </div>
+
+            <div class="plan">
+                <h3>Standard Plan</h3>
+                <p>$45 / month</p>
+                <p>All Basic features<br>Unlimited group classes<br>Free nutrition guide</p>
+                <button>Join Now</button>
+            </div>
+
+            <div class="plan">
+                <h3>Premium Plan</h3>
+                <p>$70 / month</p>
+                <p>All Standard features<br>Personal trainer sessions<br>Spa & sauna access</p>
+                <button>Join Now</button>
+            </div>
+
+        </div>
+
+        <!-- FITNESS BLOG -->
+        <h2 id="blog">Fitness Tips Blog</h2>
+        <div class="blog">
+
+            <div class="blog-post">
+                <img src="https://images.unsplash.com/photo-1534367610401-9f5ed68180aa" alt="">
+                <h3>5 Ways to Boost Your Energy</h3>
+                <p>Improve your daily performance with these simple fitness techniques...</p>
+            </div>
+
+            <div class="blog-post">
+                <img src="https://images.unsplash.com/photo-1546484959-fd8d6dec06f5" alt="">
+                <h3>Beginner’s Guide to Strength Training</h3>
+                <p>Learn how to safely start strength workouts and build muscle efficiently...</p>
+            </div>
+
+            <div class="blog-post">
+                <img src="https://images.unsplash.com/photo-1526401281623-3597188d2be7" alt="">
+                <h3>Healthy Meal Ideas</h3>
+                <p>Discover delicious and nutritious meals for a fitter lifestyle...</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 FlexFit Fitness Club | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
